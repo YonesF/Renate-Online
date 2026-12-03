@@ -421,6 +421,22 @@ h4 {
   padding-bottom: 3rem;
 }
 
+body:has(.search-page-shell) {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body:has(.search-page-shell) #innhold {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+}
+
+.search-page-shell {
+  flex: 1 0 auto;
+}
+
 .search-page .hero-search {
   width: 100%;
   margin: 1.25rem 0 1.5rem;
@@ -429,6 +445,18 @@ h4 {
 .search-result-count {
   margin: 0 0 1rem;
   color: var(--muted);
+}
+
+.search-support-card,
+.search-no-results-card {
+  width: 100%;
+  max-width: 28rem;
+  margin: 1.5rem auto 0;
+}
+
+.search-support-card .support-text,
+.search-no-results-card .support-text {
+  max-width: 23rem;
 }
 
 .search-result-category {
@@ -948,51 +976,37 @@ h4 {
 .support-contact {
   width: 100%;
   max-width: 15.5rem;
-  margin-top: 0.9rem;
-  padding-top: 0.85rem;
+  margin-top: 0.85rem;
+  padding-top: 0.7rem;
   border-top: 1px solid #eadbd8;
 }
 
-.support-contact-title {
-  margin: 0 0 0.2rem;
-  color: var(--ink);
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
-.support-contact-text {
-  margin: 0 0 0.5rem;
+.support-contact-copy {
+  margin: 0;
   color: #62626a;
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   line-height: 1.45;
 }
 
-.support-btn-secondary {
+.support-contact-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
-  max-width: 13.25rem;
-  min-height: 44px;
   gap: 0.35rem;
-  padding: 0.58rem 0.7rem;
-  background: #ffffff;
-  border: 1px solid #d8b8b5;
-  border-radius: 999px;
+  margin-top: 0.1rem;
   color: var(--red-dark);
-  font: 650 0.76rem var(--font);
+  font-weight: 650;
   text-decoration: none;
-  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+  transition: color 180ms ease;
 }
 
-.support-btn-secondary:hover {
-  background: #fff3f1;
-  border-color: var(--red-dark);
+.support-contact-link:hover {
   color: var(--red-dark);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
-.support-btn-secondary:focus-visible {
+.support-contact-link:focus-visible {
   outline: 3px solid #7d151b;
   outline-offset: 3px;
 }
