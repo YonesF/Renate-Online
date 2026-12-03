@@ -35,6 +35,7 @@
 
   const launcher = document.getElementById('chat-launcher');
   const OPEN = 'ca_chat_open';
+  const MINIMIZED = 'ca_chat_minimized';
 
   if (panel) {
     const origin = panel.dataset.origin;
@@ -45,9 +46,13 @@
       panel.classList.toggle('is-minimized', minimized);
       minimizeButton?.setAttribute('aria-label', minimized ? 'Åpne chatten' : 'Minimer chatten');
       minimizeButton?.setAttribute('aria-expanded', String(!minimized));
+      try {
+        if (minimized) sessionStorage.setItem(MINIMIZED, '1');
+        else sessionStorage.removeItem(MINIMIZED);
+      } catch (error) { /* uten lagring huskes ikke tilstanden */ }
     }
 
-    function open() {
+    function open(restoreMinimized = false) {
       window.clearTimeout(closeTimer);
       if (!panel.querySelector('iframe')) {
         const frame = document.createElement('iframe');
@@ -56,7 +61,11 @@
         frame.title = 'Chat med Lena';
         panel.appendChild(frame);
       }
-      setMinimized(false);
+      let minimized = false;
+      if (restoreMinimized) {
+        try { minimized = sessionStorage.getItem(MINIMIZED) === '1'; } catch (error) { /* se over */ }
+      }
+      setMinimized(minimized);
       panel.hidden = false;
       requestAnimationFrame(() => panel.classList.add('is-open'));
       updateScrollTopButton();
@@ -77,6 +86,7 @@
       updateScrollTopButton();
       if (launcher) launcher.hidden = false;
       try { sessionStorage.removeItem(OPEN); } catch (error) { /* se over */ }
+      try { sessionStorage.removeItem(MINIMIZED); } catch (error) { /* se over */ }
     }
 
     document.addEventListener('click', (event) => {
@@ -90,7 +100,7 @@
     });
 
     // Panelet følger med fra side til side.
-    try { if (sessionStorage.getItem(OPEN) === '1') open(); } catch (error) { /* se over */ }
+    try { if (sessionStorage.getItem(OPEN) === '1') open(true); } catch (error) { /* se over */ }
   }
 
   // «Se alle spørsmål» åpner alle FAQ-radene på forsiden.
