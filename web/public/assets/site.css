@@ -2367,6 +2367,12 @@ h4 {
   font-weight: 700;
 }
 
+.chat-minimized-avatar-logo {
+  background: var(--surface);
+  object-fit: cover;
+  object-position: left center;
+}
+
 .chat-minimized-copy {
   display: flex;
   flex-direction: column;
@@ -2511,6 +2517,12 @@ h4 {
   border-radius: 999px;
   color: #fff;
   font-weight: 700;
+}
+
+.panel-avatar-logo {
+  background: var(--surface);
+  object-fit: cover;
+  object-position: left center;
 }
 
 .panel-badge {
