@@ -11,211 +11,27 @@
   </nav>
 
   {% if is_live_sublimering %}
-  <div class="article-layout article-layout-collapsible">
-    <aside class="toc" aria-labelledby="toc-tittel">
-      <h2 id="toc-tittel">På denne siden</h2>
-      <ol>
-        <li class="toc-level-2"><a href="#slik-fungerer-sublimering">1. Slik fungerer sublimering</a></li>
-        <li class="toc-level-2"><a href="#viktigste-vedlikeholdsregler">2. Viktigste vedlikeholdsregler</a></li>
-        <li class="toc-level-2"><a href="#dysesjekk-og-rensetrappa">3. Dysesjekk og rensetrappa</a></li>
-        <li class="toc-level-2"><a href="#fargeproblemer-og-icc">4. Fargeproblemer og ICC-profiler</a></li>
-        <li class="toc-level-2"><a href="#skriverproblemer">5. Feilsøking av skriver</a></li>
-        <li class="toc-level-2"><a href="#oppbevaring-blekk-og-papir">6. Blekk, papir og arbeidsmiljø</a></li>
-      </ol>
-    </aside>
-
+  <div class="article-layout article-layout-single">
     <article class="article article-guide">
       <header class="guide-header">
-        <h1>Sublimering</h1>
-        <p class="guide-lead">Alt du trenger å vite om hvordan sublimeringsskriveren fungerer, ukentlig vedlikehold, fargeprofiler (ICC) og feilsøking når utskriften ikke ser riktig ut.</p>
-        {% include "guide_controls.twig" %}
-        <a class="featured-guide featured-guide-inline" href="/artikkel/om-guiden">
-          <span class="featured-guide-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M6 3.5h9l3 3v14H6z"/>
-              <path d="M15 3.5v3h3"/>
-              <path d="M9 11h6M9 14h6M9 17h4"/>
-            </svg>
-          </span>
-          <span class="featured-guide-copy">
-            <span class="featured-guide-label">Anbefalt guide</span>
-            <span class="featured-guide-title">Les hele vedlikeholdsguiden</span>
-            <span class="featured-guide-description">Detaljerte kapittel om vedlikehold, dysesjekk, hoderens, feilsøking og oppbevaring.</span>
-          </span>
-          <span class="featured-guide-arrow" aria-hidden="true">→</span>
-        </a>
+        <h1>{{ groups[0].title }}</h1>
+        <p class="guide-lead">Dette er Renates vedlikeholdsguide for den konverterte Epson-sublimeringsskriveren. Velg kapittelet som passer spørsmålet ditt for å lese originalveiledningen og se eksemplene.</p>
       </header>
 
-      <div class="guide-sections">
-        {% embed "guide_section.twig" with {
-          id: 'slik-fungerer-sublimering',
-          step: 1,
-          title: 'Slik fungerer sublimering og skriveren din',
-          desc: 'Kort forklaring på blekktanker, dyser og hva som skjer når skriveren står stille.'
-        } %}
-          {% block body %}
-            <p>Skriveren din har fire blekktanker (<strong>cyan, magenta, gul og sort</strong>). Fra tankene går blekket gjennom tynne slanger til <strong>blekkdysa</strong>, som fungerer som en trakt med bittesmå hull. Når du presser det ferdige arket med varme, går sublimeringsblekket over i gassform og binder seg permanent til polyesterfibre eller polyesterbelagte emner.</p>
-            <p>Hvis skriveren blir stående lenge uten bruk, kan to ting skje:</p>
-            <ul>
-              <li><strong>Luft i slangene:</strong> Fordi blekkslangene har en bueformet plassering, kan det samle seg luft når blekket står stille.<br><em>Typisk tegn:</em> Dysesjekken var fin i går, men i dag mangler det plutselig farger. Da trenger du en vanlig hoderengjøring.</li>
-              <li><strong>Blekket størkner i dysa:</strong> Hvis blekket ligger stille for lenge, kan det koagulere og danne små flak som setter seg fast i hullene i dysa.<br><em>Typisk tegn:</em> Brutte linjer eller hull på akkurat samme sted i dysesjekken ved gjentatte rens.</li>
-            </ul>
-          {% endblock %}
-        {% endembed %}
-
-        {% embed "guide_section.twig" with {
-          id: 'viktigste-vedlikeholdsregler',
-          step: 2,
-          title: 'Viktigste vedlikeholdsregler',
-          desc: '5 enkle vaner som holder skriveren frisk og hindrer tette dyser.'
-        } %}
-          {% block body %}
-            <ul>
-              <li><strong>La alltid skriveren stå PÅ:</strong> Slå aldri av strømbryteren eller trekk ut kontakten. Når skriveren står på i dvale, parkeres skrivehodet over en gummipakning (capping-stasjon) som holder dysene fuktige.</li>
-              <li><strong>Print minst én gang i uken (Gylden regel):</strong> Print 3–5 eksemplarer av dokumentet <strong>CMYK-CHART</strong> hver uke, selv når du ikke har kundeordre. Dette trekker like mye blekk fra alle fire kanaler og hindrer luft og størkning.</li>
-              <li><strong>Sjekk blekknivået før du printer:</strong> Fyll alltid på <strong>før</strong> blekket når nederste målestrek på tanken, slik at det ikke suges luft inn i slangene.</li>
-              <li><strong>Kjør alltid dysesjekk før kundeordre:</strong> Ikke print kundeordre hvis dysesjekken viser manglende linjer – løs avviket først, så slipper du feilprint og tette dyser.</li>
-              <li><strong>Dobbeltsjekk utskriftsinnstillinger:</strong> Kontroller alltid at riktig papirtype, høy kvalitet og fargeprofil er valgt før du printer, og at designfilen er i <strong>RGB</strong> (ikke CMYK).</li>
-            </ul>
-          {% endblock %}
-        {% endembed %}
-
-        {% embed "guide_section.twig" with {
-          id: 'dysesjekk-og-rensetrappa',
-          step: 3,
-          title: 'Dysesjekk og rensetrappa',
-          desc: 'Steg-for-steg når utskriften mangler streker eller farger.'
-        } %}
-          {% block body %}
-            <p>En feilfri dysesjekk skal vise heltrukne, jevne trappelinjer i alle fire farger (sort, gul, cyan og magenta) uten hull. Hvis det mangler streker, følger du <strong>rensetrappa</strong> i denne rekkefølgen:</p>
-            <ol>
-              <li><strong>Vanlig hoderens (maks 2–3 ganger på rad):</strong> Kjør én hoderens og print ny dysesjekk. Ser du fremgang, men ikke 100 % bra ennå, kan du kjøre én til (aldri mer enn 3 på rad, da bygger det seg opp skum i dysa).</li>
-              <li><strong>Hvilepause (30–60 minutter eller over natten):</strong> Hvis 2–3 hoderens ikke løser det, la skriveren stå påslått i ro slik at luftbobler i dysa får løst seg opp og blekket stabiliserer seg.</li>
-              <li><strong>Trykkrens / Power Cleaning (siste utvei):</strong> Brukes kun når vanlig hoderens + hvile ikke hjelper, eller en hel fargekanal er borte. Sørg for at blekktankene er minst 1/3 fulle, og vent minst <strong>12 timer</strong> etter en trykkrens før du eventuelt vurderer en ny.</li>
-            </ol>
-          {% endblock %}
-        {% endembed %}
-
-        {% embed "guide_section.twig" with {
-          id: 'fargeproblemer-og-icc',
-          step: 4,
-          title: 'Fargeproblemer og ICC-profiler',
-          desc: 'Når rød blir oransje, blå blir lilla eller fargene ser matte ut.'
-        } %}
-          {% block body %}
-            <p>Fargeproblemer skyldes nesten alltid fargeprofilen (ICC) eller varmeinnstillingen, ikke selve skriveren:</p>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Problem</th>
-                    <th>Sannsynlig årsak</th>
-                    <th>Hva du gjør</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td data-label="Problem">Rød blir oransje</td>
-                    <td data-label="Sannsynlig årsak">Feil ICC-profil</td>
-                    <td data-label="Hva du gjør">Installer riktig ICC-profil for blekket og papiret ditt</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">Blå blir lilla</td>
-                    <td data-label="Sannsynlig årsak">Feil ICC-profil</td>
-                    <td data-label="Hva du gjør">Oppdater ICC-profilen for ditt blekk</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">Grønn blir blå</td>
-                    <td data-label="Sannsynlig årsak">Lavt gult blekk, eller manglende ICC-profil</td>
-                    <td data-label="Hva du gjør">Sjekk gult blekknivå og kjør dysesjekk. Installer ICC-profil</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">Svart blir brunlig/grønnlig</td>
-                    <td data-label="Sannsynlig årsak">For lite varme eller for kort tid i pressen</td>
-                    <td data-label="Hva du gjør">Øk temperaturen litt og legg til 10–15 sek pressetid</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">Alle farger er matte/gråaktige</td>
-                    <td data-label="Sannsynlig årsak">Ingen ICC-profil installert (eller du ser på papiret før pressing)</td>
-                    <td data-label="Hva du gjør">Husk at fargene ser matte ut på papiret før varme. Installer riktig ICC-profil</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">Fargene er for mørke</td>
-                    <td data-label="Sannsynlig årsak">Designfilen er i CMYK i stedet for RGB</td>
-                    <td data-label="Hva du gjør">Bytt til RGB i designprogrammet før utskrift</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          {% endblock %}
-        {% endembed %}
-
-        {% embed "guide_section.twig" with {
-          id: 'skriverproblemer',
-          step: 5,
-          title: 'Feilsøking av skriverproblemer',
-          desc: 'Løsninger på striper i utskriften, manglende farger og blinkende lamper.'
-        } %}
-          {% block body %}
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Problem</th>
-                    <th>Sannsynlig årsak</th>
-                    <th>Hva du gjør</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td data-label="Problem">Striper/banding (horisontale linjer)</td>
-                    <td data-label="Sannsynlig årsak">Tette dyser, feil papirinnstilling, eller for lav kvalitet i driver</td>
-                    <td data-label="Hva du gjør">1. Kjør dysesjekk.<br>2. Ved brutte linjer: følg rensetrappa.<br>3. Sjekk papirtype og høy kvalitet i driveren.</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">En farge mangler helt</td>
-                    <td data-label="Sannsynlig årsak">Tett dyse, tom tank, eller luft i slangen</td>
-                    <td data-label="Hva du gjør">1. Sjekk blekknivå.<br>2. Kjør dysesjekk.<br>3. Følg rensetrappa.</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">Skriveren stopper midt i en print</td>
-                    <td data-label="Sannsynlig årsak">Ustabilt WiFi, driver-problem, eller papirstopp</td>
-                    <td data-label="Hva du gjør">1. Bruk USB-kabel i stedet for WiFi.<br>2. Start skriveren på nytt.<br>3. Bruk full Epson-driver (ikke AirPrint).</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">Feillamper blinker</td>
-                    <td data-label="Sannsynlig årsak">Full blekkpute/vedlikeholdstank, papirstopp eller tomt blekk</td>
-                    <td data-label="Hva du gjør">Sjekk feilmeldingen på skjermen. Ved full blekkpute må puten byttes og telleren nullstilles</td>
-                  </tr>
-                  <tr>
-                    <td data-label="Problem">Bølget mønster (moiré)</td>
-                    <td data-label="Sannsynlig årsak">For lav oppløsning på bildet, eller bildet er strukket</td>
-                    <td data-label="Hva du gjør">Bruk bilder med minimum 300 DPI og unngå å strekke bildet utover originalstørrelsen</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          {% endblock %}
-        {% endembed %}
-
-        {% embed "guide_section.twig" with {
-          id: 'oppbevaring-blekk-og-papir',
-          step: 6,
-          title: 'Blekk, papir og arbeidsmiljø',
-          desc: 'Riktig side av papiret, romtemperatur og oppbevaring av blekk.'
-        } %}
-          {% block body %}
-            <ul>
-              <li><strong>Romtemperatur og fuktighet:</strong> Hold arbeidsrommet på <strong>15–30 °C</strong> og <strong>35–65 % relativ luftfuktighet</strong>. For tørr luft tørker ut dysene; for høy fuktighet trekker inn i papiret.</li>
-              <li><strong>Print på riktig side av papiret:</strong> Print alltid på den <strong>belagte siden</strong> (coated side) av sublimeringspapiret. Baksiden har som regel logo.</li>
-              <li><strong>Oppbevaring av blekk:</strong> Oppbevar flaskene forseglet og kjølig (15–25 °C) unna direkte sollys. <strong>Rull flaskene forsiktig</strong> én gang i måneden for å blande pigmentene (ikke rist – det lager luftbobler).</li>
-            </ul>
-          {% endblock %}
-        {% endembed %}
-      </div>
+      <section class="group guide-index" aria-label="Kapitler i Renates vedlikeholdsguide">
+        <h2>Velg kapittel</h2>
+        <ol class="chapters">
+          {% for document in groups[0].documents %}
+          <li>
+            <a class="chapter" href="/artikkel/{{ document.slug }}">
+              <span class="chapter-title">{{ document.title }}</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
     </article>
   </div>
-
   {% elseif category.slug == 'varmepresser' %}
   <div class="article-layout article-layout-collapsible">
     <aside class="toc" aria-labelledby="toc-tittel">
@@ -553,25 +369,6 @@
   {% else %}
   <h1>{{ category.name }}</h1>
 
-  {% if category.slug == 'sublimering' %}
-  <a class="featured-guide" href="/artikkel/om-guiden">
-    <span class="featured-guide-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 3.5h9l3 3v14H6z"/>
-        <path d="M15 3.5v3h3"/>
-        <path d="M9 11h6M9 14h6M9 17h4"/>
-      </svg>
-    </span>
-    <span class="featured-guide-copy">
-      <span class="featured-guide-label">Anbefalt guide</span>
-      <span class="featured-guide-title">Les hele vedlikeholdsguiden</span>
-      <span class="featured-guide-description">Alt om vedlikehold, dysesjekk, hoderens, feilsøking og oppbevaring av skriveren din.</span>
-    </span>
-    <span class="featured-guide-arrow" aria-hidden="true">→</span>
-  </a>
-  {% endif %}
-
-  {% if category.slug != 'sublimering' %}
   {% for group in groups %}
   <section class="group"{% if group.slug %} id="{{ group.slug }}"{% endif %}>
     <h2>{{ group.title ?? 'Artikler' }}</h2>
@@ -587,7 +384,6 @@
     </ol>
   </section>
   {% endfor %}
-  {% endif %}
   {% endif %}
 </div>
 {% endblock %}
