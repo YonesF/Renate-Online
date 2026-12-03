@@ -246,5 +246,37 @@
     "url": "https://creativeart.no/pages/kontakt",
     "keywords": "kontakt kundeservice hjelp spørsmål epost telefon bestilling produkt prosjekt",
     "popular": false
+  },
+  {
+    "title": "Hva er sublimering? Visuell introduksjon fra CreativeArt",
+    "desc": "Kort visuell forklaring av overføring fra papir til blankt produkt med varme og trykk.",
+    "badge": "CreativeArt på Instagram",
+    "url": "https://www.instagram.com/p/Cn_D0cwsDeO/?img_index=3",
+    "keywords": "sublimering hvordan fungerer overføre papir trykk varme polyester belegg",
+    "popular": false
+  },
+  {
+    "title": "Sublimering på fargede kopper",
+    "desc": "Se hvordan koppens bakgrunnsfarge påvirker lyse og svake motivfarger.",
+    "badge": "CreativeArt på Instagram",
+    "url": "https://www.instagram.com/p/DdB8_LPjDk8/?img_index=1",
+    "keywords": "fargede kopper farge lys svak motiv kontrast hvitt bakgrunnsfarge",
+    "popular": false
+  },
+  {
+    "title": "Unngå svake og ujevne trykk på emaljekopper",
+    "desc": "Visuelt eksempel på motkopp, plassering og jevnt trykk ved koppepress.",
+    "badge": "CreativeArt på Instagram",
+    "url": "https://www.instagram.com/p/DcqCmUvDHDK/?img_index=1",
+    "keywords": "emaljekopp emaljekopper koppepresse motkopp ujevnt svakt trykk 5,5 cm press",
+    "popular": false
+  },
+  {
+    "title": "Klargjør motivet for koppepress i Photoshop",
+    "desc": "Eksempel på motivoppsett i Photoshop og pressing av emaljekopp.",
+    "badge": "CreativeArt på Instagram",
+    "url": "https://www.instagram.com/p/DdjekTMsRiL/",
+    "keywords": "photoshop motiv oppsett koppepress emaljekopp print utskriftsinnstillinger trykk varmeelement",
+    "popular": false
   }
 ]
