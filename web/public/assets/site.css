@@ -391,10 +391,12 @@ h4 {
 }
 
 .search-suggestions {
-  position: absolute;
-  top: calc(100% + 0.45rem);
+  position: fixed;
+  z-index: 100;
+  top: 0;
   left: 0;
-  right: 0;
+  width: auto;
+  right: auto;
   margin: 0;
   padding: 0.45rem 0;
   list-style: none;
@@ -403,8 +405,56 @@ h4 {
   border-radius: 14px;
   box-shadow: 0 16px 38px rgba(29, 29, 31, 0.16), 0 2px 6px rgba(29, 29, 31, 0.06);
   text-align: left;
-  max-height: 23rem;
+  max-height: min(23rem, calc(100vh - 1rem));
   overflow-y: auto;
+}
+
+.search-suggestion-empty {
+  padding: 0.8rem 1.1rem;
+  color: #6c6c75;
+  font-size: 0.9rem;
+}
+
+.search-page {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding-bottom: 3rem;
+}
+
+.search-page .hero-search {
+  width: 100%;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.search-result-count {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.search-result-category {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--red-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.search-no-results {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--muted);
+}
+
+.search-no-results h2 {
+  margin: 0 0 0.5rem;
+  color: var(--ink);
+  font-size: 1.2rem;
+}
+
+.search-no-results p:last-of-type {
+  margin-bottom: 1rem;
 }
 
 .search-suggestion-item {

@@ -190,6 +190,27 @@ final readonly class Library
     }
 
     /**
+     * Hele, publiserte artikler i målgruppen, rangert mot kundens søk.
+     *
+     * @param list<string> $audiences
+     * @return list<SearchResult>
+     */
+    public function search(string $query, array $audiences): array
+    {
+        $rows = $this->rows(
+            "SELECT d.slug, d.title, d.summary, d.markdown, c.name AS category_name,
+                    'article' AS search_source
+             FROM kb_documents d
+             JOIN kb_categories c ON c.id = d.category_id
+             WHERE {$this->visible($audiences)}
+             ORDER BY c.sort_order, d.sort_order, d.title",
+            $audiences,
+        );
+
+        return (new SearchIndex())->search($query, [...$rows, ...SearchCatalog::documents()]);
+    }
+
+    /**
      * Vilkåret som avgjør hva som er synlig. Målgruppene bindes som verdier.
      *
      * @param list<string> $audiences

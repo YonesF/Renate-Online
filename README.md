@@ -2,7 +2,7 @@
 
 Hjelpeside, AI-assistent og konsoll for creativeart.no. Arkitektur, flyt og rekkefølge står i [docs/ARKITEKTUR.md](docs/ARKITEKTUR.md).
 
-Status: prototype. Hjelpesiden viser guidene fra `knowledge/`, og Lena svarer i chatten ut fra dem. Ikke bygd: søk (`search` svarer 501), konsollen for ansatte og sporing til Langfuse.
+Status: prototype. Hjelpesiden viser guidene fra `knowledge/`, og Lena svarer i chatten ut fra dem. Hjelpesidens søk dekker publiserte artikler og den delte katalogen over kuraterte hjelpeemner og kategorier; den planlagte Rust-søketjenesten (`search`) svarer fortsatt 501. Ikke bygd: konsollen for ansatte og sporing til Langfuse.
 
 | Mappe | Tjeneste | Språk | Eier |
 |---|---|---|---|

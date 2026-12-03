@@ -1,0 +1,21 @@
+<form class="hero-search" action="/sok" method="get" role="search">
+  <input
+    type="search"
+    name="q"
+    class="hero-search-input"
+    value="{{ query ?? '' }}"
+    placeholder='Søk etter spørsmål eller problem, f.eks. "hvorfor fester ikke vinylen"'
+    aria-label="Søk etter spørsmål eller problem"
+    autocomplete="off"
+    aria-autocomplete="list"
+    aria-controls="search-suggestions"
+    maxlength="120"
+  >
+  <button type="submit" class="hero-search-btn" aria-label="Søk">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="6.5"/>
+      <path d="M19.5 19.5l-4-4"/>
+    </svg>
+  </button>
+  <ul class="search-suggestions" id="search-suggestions" role="listbox" aria-label="Søkeforslag" hidden></ul>
+</form>

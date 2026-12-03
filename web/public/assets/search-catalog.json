@@ -1,0 +1,250 @@
+[
+  {
+    "title": "Vinyl og tekstil",
+    "desc": "Guider og svar om tekstilvinyl, klargjøring, pressing og vask.",
+    "badge": "Kategori",
+    "url": "/kategori/vinyl-og-tekstil",
+    "keywords": "vinyl tekstil tekstilvinyl htv pressing klargjøring vask folie",
+    "popular": true
+  },
+  {
+    "title": "Hvorfor fester ikke tekstilvinylen eller trykket seg?",
+    "desc": "Forpress i 3–5 sek for å fjerne fukt, og sjekk temperatur, tid og trykk.",
+    "badge": "Vinyl og tekstil",
+    "url": "/kategori/vinyl-og-tekstil#hvorfor-fester-ikke-tekstilvinylen",
+    "keywords": "hvorfor fester ikke vinylen venylen tekstilvinyl htv folie trykket løsner faller av sitter ikke",
+    "popular": true
+  },
+  {
+    "title": "Hvilken varmeinnstilling, temperatur og tid skal jeg bruke?",
+    "desc": "Tabell med temperatur, tid og trykk for HTV, tekstil, kopper og blanks.",
+    "badge": "Varmepresser",
+    "url": "/kategori/varmepresser#varmeinnstillinger",
+    "keywords": "hvilken varmeinnstilling varme temperatur grader tid sekunder trykk innstilling varmepresse presse",
+    "popular": true
+  },
+  {
+    "title": "Hvordan fungerer sublimering og skriveren din?",
+    "desc": "Blekkflyt fra tank til dyse, og hva som skjer når skriveren står ubrukt.",
+    "badge": "Sublimering",
+    "url": "/artikkel/slik-fungerer-skriveren-din",
+    "keywords": "hvordan fungerer sublimering skriver printer epson blekktank blekkflyt dyse gassform polyester",
+    "popular": true
+  },
+  {
+    "title": "Slik tar og leser du en dysesjekk",
+    "desc": "Finn dysesjekken i skriverdriveren, og se hva hele eller brutte linjer betyr.",
+    "badge": "Sublimering",
+    "url": "/artikkel/dysesjekk-slik-leser-du-den",
+    "keywords": "dysesjekk dysekontroll nozzle check testutskrift manglende brudd hull striper skriverdriver windows mac",
+    "popular": true
+  },
+  {
+    "title": "Hoderens, hvileperiode og trykkrens",
+    "desc": "Renates steg-for-steg-rutine for rens, inkludert når du bør stoppe.",
+    "badge": "Sublimering",
+    "url": "/artikkel/hoderens-og-trykkrens-steg-for-steg",
+    "keywords": "hoderens hoderengjøring head cleaning hvileperiode purge print trykkrens power clean power cleaning rensing tett dyse luft boble",
+    "popular": false
+  },
+  {
+    "title": "Blasse eller falmede farger etter pressing",
+    "desc": "Sjekk belagt papirtype (coated side), forpress emnet og juster varme/tid.",
+    "badge": "Varmepresser",
+    "url": "/kategori/varmepresser#presseproblemer",
+    "keywords": "blasse falmede svake farger feil side av papiret coated etter pressing",
+    "popular": true
+  },
+  {
+    "title": "Fargeproblemer og ICC-profiler (rød blir oransje, blå blir lilla)",
+    "desc": "Løsninger når fargene blir feil, matte, for mørke eller brunlige.",
+    "badge": "Sublimering",
+    "url": "/artikkel/feilsoking-vanlige-problemer-og-losninger#fargeproblemer",
+    "keywords": "fargeproblemer feil farge icc profil rød oransje blå lilla grønn svart brunlig matt mørke cmyk rgb",
+    "popular": true
+  },
+  {
+    "title": "Hvor lang leveringstid er det og hva er fraktbetingelsene?",
+    "desc": "1–5 dager med Bring pakke, fri frakt over 2000 kr og henting i Kristiansand.",
+    "badge": "Bestilling & levering",
+    "url": "https://creativeart.no/pages/fraktbetingelser",
+    "keywords": "hvor lang leveringstid levering frakt bestilling pakke sporing sende søgne kristiansand fraktbetingelser",
+    "popular": true
+  },
+  {
+    "title": "Kan jeg returnere produkter? (Angrerett og retur)",
+    "desc": "14 dagers angrerett på ubrukte varer i original emballasje.",
+    "badge": "Bestilling & levering",
+    "url": "https://creativeart.no/policies/refund-policy",
+    "keywords": "kan jeg returnere produkter retur bytte angrerett reklamasjon pengene tilbake refund",
+    "popular": true
+  },
+  {
+    "title": "Ghosting – skygge eller dobbeltbilde ved siden av motivet",
+    "desc": "Fest papiret med varmebestandig tape og åpne pressen rolig.",
+    "badge": "Varmepresser",
+    "url": "/kategori/varmepresser#presseproblemer",
+    "keywords": "ghosting skygge dobbeltbilde uskarpt utydelig forskjøvet varmebestandig tape",
+    "popular": false
+  },
+  {
+    "title": "Striper i utskriften (banding) eller en farge mangler helt",
+    "desc": "Kjør dysesjekk, følg rensetrappa og kontroller papirtype i driveren.",
+    "badge": "Sublimering",
+    "url": "/artikkel/feilsoking-vanlige-problemer-og-losninger#skriverproblemer",
+    "keywords": "striper horisontale linjer banding en farge mangler helt borte skriverproblemer",
+    "popular": false
+  },
+  {
+    "title": "Kutte- og presseinnstillinger for Flexi Premium tekstilvinyl (HTV)",
+    "desc": "Veiledende innstillinger for Silhouette og vaskeråd for tekstilvinyl.",
+    "badge": "Vinyl og tekstil",
+    "url": "https://creativeart.no/pages/kutteinstillinger",
+    "keywords": "kutteinnstillinger kutteinstillinger silhouette kniv flexi premium htv tekstilvinyl",
+    "popular": false
+  },
+  {
+    "title": "Klargjøring av tekstiler og blanks (lo-rulle og forpressing)",
+    "desc": "Slik unngår du fukt, støv og prikker i tekstiltrykket.",
+    "badge": "Vinyl og tekstil",
+    "url": "/kategori/vinyl-og-tekstil#klargjoring-av-tekstil",
+    "keywords": "klargjøring tekstil klær t-skjorte genser forpresse lo-rulle lorulle blanks polyester",
+    "popular": false
+  },
+  {
+    "title": "Vaskeråd og holdbarhet – fargen blekner etter vask",
+    "desc": "Vent 24 timer før vask, vask på vranga og bruk 100 % polyester ved sublimering.",
+    "badge": "Vinyl og tekstil",
+    "url": "/kategori/vinyl-og-tekstil#vask-og-holdbarhet",
+    "keywords": "fargen blekner etter vask vaske vrangen kaldvask vaskeråd tørketrommel polyester bomull slites bort",
+    "popular": false
+  },
+  {
+    "title": "Små hvite eller blå prikker i trykket",
+    "desc": "Skyldes fuktighet eller støv/lo – bruk lo-rulle og forpress i 10–15 sek.",
+    "badge": "Vinyl og tekstil",
+    "url": "/kategori/vinyl-og-tekstil#problemer-pa-tekstil-og-emner",
+    "keywords": "små hvite blå prikker støv lo fuktighet prikkete i trykket",
+    "popular": false
+  },
+  {
+    "title": "Firkantramme eller pressmerker rundt motivet",
+    "desc": "Klipp papiret nærmere motivet, reduser trykket eller bruk beskyttelsespapir.",
+    "badge": "Varmepresser",
+    "url": "/kategori/varmepresser#presseproblemer",
+    "keywords": "firkantramme firkantmerke pressmerker ramme rundt motivet papirkant i stoffet",
+    "popular": false
+  },
+  {
+    "title": "Gulning på hvite områder etter pressing",
+    "desc": "Temperaturen på varmepressen er for høy – senk med 5–10 °C.",
+    "badge": "Varmepresser",
+    "url": "/kategori/varmepresser#presseproblemer",
+    "keywords": "gulning gult svidd brent misfarging på hvite områder for høy temperatur",
+    "popular": false
+  },
+  {
+    "title": "Motivet fester seg ikke på koppen (koppepresse)",
+    "desc": "Sjekk at koppen har sublimeringsbelegg (coating) og øk eventuelt temperaturen.",
+    "badge": "Varmepresser",
+    "url": "/kategori/varmepresser#presseproblemer",
+    "keywords": "motivet fester seg ikke på koppen kopp kopper krus koppepresse keramikk belegg coating",
+    "popular": false
+  },
+  {
+    "title": "Riktig lag-på-lag oppsett i varmepressen (teflonark og papir)",
+    "desc": "Rekkefølge fra bunn til topp med beskyttelsespapir, emne, motiv og teflonark.",
+    "badge": "Varmepresser",
+    "url": "/kategori/varmepresser#klargjoring-og-oppsett",
+    "keywords": "lag på lag oppsett rekkefølge teflonark teflon beskyttelsespapir tegnepapir blowout",
+    "popular": false
+  },
+  {
+    "title": "Vedlikehold av varmepresse, IR-termometer og bytte av teflonark",
+    "desc": "Månedlig temperatursjekk og når du bør bytte teflonarket.",
+    "badge": "Varmepresser",
+    "url": "/kategori/varmepresser#vedlikehold-av-varmepresse",
+    "keywords": "vedlikehold varmepresse ir-termometer måle temperatur bytte teflonark brennmerker",
+    "popular": false
+  },
+  {
+    "title": "Daglige og ukentlige vedlikeholdsrutiner",
+    "desc": "Se Renates sjekklister for før print, ukentlig bruk og grundigere vedlikehold.",
+    "badge": "Sublimering",
+    "url": "/artikkel/vedlikeholdsrutiner",
+    "keywords": "vedlikehold vedlikeholdsrutine daglig ukentlig månedlig cmyk chart print skriver strøm ferie blekknivå",
+    "popular": false
+  },
+  {
+    "title": "Skriveren stopper midt i en utskrift",
+    "desc": "Se feilsøkingsråd for stopp, tilkobling, driver og papirstopp.",
+    "badge": "Sublimering",
+    "url": "/artikkel/feilsoking-vanlige-problemer-og-losninger#skriverproblemer",
+    "keywords": "skriveren stopper midt i print wifi usb kabel driver airprint papirstopp tilkobling",
+    "popular": false
+  },
+  {
+    "title": "Blekkpute eller vedlikeholdstank: feilmelding og bytte",
+    "desc": "Åpne Renates kapittel om blekkputen og vedlikeholdstanken.",
+    "badge": "Sublimering",
+    "url": "/artikkel/bytting-av-blekkpute-vedlikeholdstank",
+    "keywords": "feillamper blinker blekkpute avfallsblekk vedlikeholdstank bytte skifte full feilmelding service",
+    "popular": false
+  },
+  {
+    "title": "Oppbevaring av blekk, sublimeringspapir og luftfuktighet",
+    "desc": "Romtemperatur (15–30 °C), luftfuktighet (35–65 %) og riktig side av papiret.",
+    "badge": "Sublimering",
+    "url": "/artikkel/arbeidsmiljo-og-oppbevaring",
+    "keywords": "oppbevaring blekk flasker rulle utløpsdato sublimeringspapir belagt side luftfuktighet temperatur",
+    "popular": false
+  },
+  {
+    "title": "Produkter, blekk, papir og tilbehør – gå til nettbutikken",
+    "desc": "Se hele utvalget vårt på creativeart.no.",
+    "badge": "Produkter & tilbehør",
+    "url": "https://creativeart.no/",
+    "keywords": "produkter tilbehør nettbutikk kjøpe bestille blekk papir presse vinyl butikk",
+    "popular": false
+  },
+  {
+    "title": "Varmepresser",
+    "desc": "Guider om varmeinnstillinger, pressing, feilsøking og vedlikehold.",
+    "badge": "Kategori",
+    "url": "/kategori/varmepresser",
+    "keywords": "varmepresse varmeinnstilling temperatur trykk tid pressing vedlikehold",
+    "popular": true
+  },
+  {
+    "title": "Sublimering",
+    "desc": "Guider om sublimeringsprinter, blekk, papir, dysesjekk og vedlikehold.",
+    "badge": "Kategori",
+    "url": "/kategori/sublimering",
+    "keywords": "sublimering printer skriver blekk papir dysesjekk vedlikehold",
+    "popular": true
+  },
+  {
+    "title": "Bestilling og levering",
+    "desc": "Informasjon om leveringstid, frakt, bestilling og retur.",
+    "badge": "Kategori",
+    "url": "https://creativeart.no/pages/fraktbetingelser",
+    "keywords": "bestilling levering leveringstid frakt pakke sporing retur angrerett",
+    "popular": true
+  },
+  {
+    "title": "Produkter og tilbehør",
+    "desc": "Se produkter, blekk, papir, varmepresser og tilbehør.",
+    "badge": "Kategori",
+    "url": "https://creativeart.no/",
+    "keywords": "produkter tilbehør blekk papir varmepresse vinyl butikk kjøpe",
+    "popular": false
+  },
+  {
+    "title": "Kontakt Creative Art",
+    "desc": "Kontakt kundeservice hvis du trenger hjelp med en bestilling, et produkt eller et prosjekt.",
+    "badge": "Kontakt",
+    "url": "https://creativeart.no/pages/kontakt",
+    "keywords": "kontakt kundeservice hjelp spørsmål epost telefon bestilling produkt prosjekt",
+    "popular": false
+  }
+]

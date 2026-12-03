@@ -1,0 +1,41 @@
+{% extends "base.twig" %}
+
+{% block title %}Søk i hjelpesenteret – CreativeArt{% endblock %}
+
+{% block ask %}{% endblock %}
+
+{% block main %}
+<div class="wrap page">
+  <nav class="page-back page-back-top" aria-label="Tilbake til hjelpesenter øverst">
+    {% include "back_button.twig" %}
+  </nav>
+
+  <section class="search-page" aria-labelledby="search-title">
+    <h1 id="search-title">Søk i hjelpesenteret</h1>
+    {% include "search_form.twig" %}
+
+    {% if query == '' %}
+    <p class="search-no-results">Skriv inn et søkeord for å finne relevante artikler.</p>
+    {% elseif results is empty %}
+    <section class="search-no-results" role="status">
+      <h2>Ingen treff for «{{ query }}»</h2>
+      <p>Prøv et annet ord eller en kortere søkefrase. Du kan også spørre Lena om hjelp.</p>
+      <button type="button" class="button" data-chat-open>Spør Lena</button>
+    </section>
+    {% else %}
+    <p class="search-result-count">Fant {{ results|length }} {{ results|length == 1 ? 'artikkel' : 'artikler' }} for «{{ query }}».</p>
+    <ol class="chapters search-results" aria-label="Søkeresultater">
+      {% for result in results %}
+      <li>
+        <a class="chapter search-result" href="{{ result.url }}">
+          <span class="search-result-category">{{ result.categoryName }}</span>
+          <span class="chapter-title">{{ result.title }}</span>
+          <span class="chapter-summary">{{ result.excerpt }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}
