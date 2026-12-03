@@ -12,8 +12,8 @@ use App\Uid;
 return new class extends VisitorPage {
     private const int MAX_LENGTH = 4000;
     private const array AUDIENCES = ['public'];
-    private const string UNAVAILABLE = 'Lena er ikke tilgjengelig akkurat nå. Ta kontakt med oss via nettbutikken '
-        . 'på creativeart.no, så hjelper vi deg.';
+    private const string UNAVAILABLE = 'Lena er ikke tilgjengelig akkurat nå. Ta kontakt via '
+        . '[kontaktsiden til CreativeArt](https://creativeart.no/pages/kontakt), så hjelper vi deg.';
 
     /**
      * POST /conversation/send: lagrer kundens melding og strømmer Lenas svar.
