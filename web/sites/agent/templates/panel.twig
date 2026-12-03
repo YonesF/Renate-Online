@@ -12,15 +12,22 @@
     </div>
   </header>
 
-  <div class="panel-log" id="log" role="log" aria-live="polite" aria-label="Samtalen">
-    <div class="msg msg-lena">
-      <p>Hei, jeg er Lena. Jeg er en AI-assistent hos CreativeArt, og svarer på spørsmål om vedlikehold av sublimeringsskriveren din. Hva lurer du på?</p>
+  <div class="panel-log-wrap">
+    <div class="panel-log" id="log" role="log" aria-live="polite" aria-label="Samtalen">
+      <div class="msg msg-lena">
+        <p>Hei, jeg er Lena. Jeg er en AI-assistent hos CreativeArt, og svarer på spørsmål om vedlikehold av sublimeringsskriveren din. Hva lurer du på?</p>
+      </div>
+      <div class="panel-suggestions" id="suggestions">
+        <button type="button">Dysesjekken mangler en farge. Hva gjør jeg?</button>
+        <button type="button">Hvor ofte bør jeg printe?</button>
+        <button type="button">Hva gjør jeg før ferien?</button>
+      </div>
     </div>
-    <div class="panel-suggestions" id="suggestions">
-      <button type="button">Dysesjekken mangler en farge. Hva gjør jeg?</button>
-      <button type="button">Hvor ofte bør jeg printe?</button>
-      <button type="button">Hva gjør jeg før ferien?</button>
-    </div>
+    <button type="button" class="panel-scroll-latest" id="scroll-latest" aria-label="Rull til nyeste melding" title="Rull til nyeste melding" aria-hidden="true" tabindex="-1">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 5v14M19 12l-7 7-7-7"/>
+      </svg>
+    </button>
   </div>
 
   <form class="panel-form" id="form">

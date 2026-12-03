@@ -4,6 +4,7 @@
 
   const panel = document.querySelector('.panel');
   const log = document.getElementById('log');
+  const scrollLatest = document.getElementById('scroll-latest');
   const form = document.getElementById('form');
   const input = document.getElementById('input');
   const suggestions = document.getElementById('suggestions');
@@ -11,6 +12,20 @@
   const helpOrigin = panel.dataset.helpOrigin || '';
   const params = new URLSearchParams(location.search);
   const page = params.get('page') ? { url: params.get('page'), title: params.get('title') || '' } : null;
+
+  function updateScrollButton() {
+    const distanceFromBottom = log.scrollHeight - log.clientHeight - log.scrollTop;
+    const isVisible = distanceFromBottom > 80;
+    scrollLatest.classList.toggle('is-visible', isVisible);
+    scrollLatest.setAttribute('aria-hidden', String(!isVisible));
+    scrollLatest.tabIndex = isVisible ? 0 : -1;
+  }
+
+  log.addEventListener('scroll', updateScrollButton, { passive: true });
+  scrollLatest.addEventListener('click', () => {
+    log.scrollTo({ top: log.scrollHeight, behavior: 'smooth' });
+  });
+  updateScrollButton();
 
   // Enhetstokenet: 32 tilfeldige byte som base64url (43 tegn). Serveren lagrer bare en HMAC.
   const KEY = 'ca_agent_token';
@@ -135,8 +150,9 @@
           if (event.type === 'delta') {
             answer += event.text;
             bubble.classList.remove('msg-typing');
+            const followLatest = log.scrollHeight - log.clientHeight - log.scrollTop <= 80;
             bubble.innerHTML = render(answer);
-            log.scrollTop = log.scrollHeight;
+            if (followLatest) log.scrollTop = log.scrollHeight;
           }
         }
       }
